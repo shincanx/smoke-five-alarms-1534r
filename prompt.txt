@@ -1,0 +1,1 @@
+Build a one-line smoke detector restaurant review entry for make.fun bounty u-bryanphan-smoke-detector-restaurant-review-39152b5f: stdlib main.py writing the exact line to entry.txt in MAKEFUN_OUTPUT_DIR, README with live make.fun badges, then commit.
